@@ -1,0 +1,8 @@
+# numpy is the only hard dependency (used for timing + verification).
+numpy>=1.19
+
+# Optional: a real TVM install activates the te.create_schedule backend.
+# Install whichever has a wheel for your platform/Python:
+#   pip install apache-tvm
+#   pip install tlcpack            # nightly community builds
+#   conda install -c tlcpack tvm

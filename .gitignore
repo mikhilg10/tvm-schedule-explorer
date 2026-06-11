@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+*.log
+# scratch files used during development (do not match __init__.py)
+_full.txt
+_nesttest.py
